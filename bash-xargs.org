@@ -1,0 +1,4 @@
+Dividing line different parameters into the bash command
+#+BEGIN_SRC shell
+echo parameter-1 parameter-2 | xargs -l bash -c 'echo $0 $1'
+#+END_SRC
