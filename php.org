@@ -1,5 +1,8 @@
 *** 判断系统
-DIRECTORY_SEPARATOR php自带的一个内置常量，用来显示系统分隔符的命令，不需要任何定义与包含即可直接使用。众所周知，在windows下路径分隔符是\（当然/在部分系统上也是可以正常运行的），在linux上路径的分隔符是/，DIRECTORY_SEPARATOR 这个额常量存在的意义就是会根据不同的操作系统来显示不同的分隔符。
+DIRECTORY_SEPARATOR php自带的一个内置常量，用来显示系统分隔符的命令，不需要任何定义与包含即可直接使用。
+
+众所周知，在windows下路径分隔符是\（当然/在部分系统上也是可以正常运行的），在linux上路径的分隔符是/，DIRECTORY_SEPARATOR 这个额常量存在的意义就是会根据不同的操作系统来显示不同的分隔符。
+
 PATH_SEPARATOR 是一个常量，在linux系统中是一个" : "号,Windows上是一个";"号。
 #+BEGIN_SRC php
 echo DIRECTORY_SEPARATOR=='\\'?'windows 服务器':'不是 widnows 服务器';
