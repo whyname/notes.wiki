@@ -48,6 +48,11 @@ emacs
 | key          | description | another |
 |--------------+-------------+---------|
 | M-left/right | 升/降级标题 |         |
+*** filetree
+| key     | description    | another   |
+|---------+----------------+-----------|
+| SPC f t | 打开文件树     | neotree   |
+| C-x C-j | 进入当前文件夹 | dired模式 |
 
 ** chinese
 #+BEGIN_SRC shell
