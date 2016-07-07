@@ -39,15 +39,23 @@
 |--------+-------------------+---------|
 | gg v G | selected all text |         |
 *** evil
-| key    | description       | another |
-|--------+-------------------+---------|
+| key | description   | another |
+|-----+---------------+---------|
 | C-z | holy and evil |         |
+*** title
+| key          | description | another |
+|--------------+-------------+---------|
+| M-left/right | 升/降级标题 |         |
+
 ** chinese
 install fcitx and sogou-pinyin
 export LC_CTYPE="zh_CN.UTF-8" >> ~/.profile
-run emacs by shell
+run emacs by shel
 
-**** org
+** org
+*** 导出
+[ C-c C-e ]: 导出为html, PDF或者其他格式
+*** 代码
 输入代码块，可以在 emacs 中先输入 <，再输入 s，再按TAB键来生成代码块模板。有以下快捷模板，
 #+BEGIN_EXAMPLE
 s	#+BEGIN_SRC ... #+END_SRC 
