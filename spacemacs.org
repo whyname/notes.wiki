@@ -76,3 +76,5 @@ A	#+ASCII:
 i	#+INDEX: line 
 I	#+INCLUDE: line 
 #+END_EXAMPLE
+*** 段落
+纯文本之间留空行，来区分段落
