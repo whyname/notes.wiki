@@ -1,9 +1,11 @@
 ** install
 *** linux
-1) apt-get install python-pip git emacs24
-2) git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d
-3) pip install -U pip
-4) emacs
+#+BEGIN_SRC shell 
+apt-get install python-pip git emacs24
+git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d
+pip install -U pip
+emacs
+#+END_SRC
 *** macOS
 *** windows
 ** config
@@ -48,9 +50,11 @@
 | M-left/right | 升/降级标题 |         |
 
 ** chinese
-install fcitx and sogou-pinyin
-export LC_CTYPE="zh_CN.UTF-8" >> ~/.profile
-run emacs by shel
+#+BEGIN_SRC shell
+sudo apt-get install fcitx
+echo "export LC_CTYPE='zh_CN.UTF-8'" >> ~/.profile
+emacs
+#+END_SRC
 
 ** org
 *** 导出
