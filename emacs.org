@@ -1,3 +1,48 @@
+* spacemacs
+** install
+*** linux
+1) apt-get install python-pip git emacs24
+2) git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d
+3) pip install -U pip
+4) emacs
+*** macOS
+*** windows
+** config
+** hot key
+*** help
+| key   | description       | another |
+|-------+-------------------+---------|
+| C-h-k | describe key      |         |
+| C-h-f | describe function |         |
+| C-h-v | describe variable |         |
+*** indent
+| key   | description      | another           |
+|-------+------------------+-------------------|
+| n <<  | n lines unindent | C-c <             |
+| n >>  | n lines indent   | C-c >             |
+| C-M-\ | auto indent      | M-x indent-region |
+*** align
+| key       | description         | another |
+|-----------+---------------------+---------|
+| SPC x a = | align reapet by '=' |         |
+| SPC x a , | align reapet by ',' |         |
+*** comment
+| key     | description          | another |
+|---------+----------------------+---------|
+| SPC c l | comment or uncomment |         |
+*** git
+| key     | description          | another |
+|---------+----------------------+---------|
+| SPC g   |                      |         |
+| SPC g   |                      |         |
+*** vim
+| key    | description       | another |
+|--------+-------------------+---------|
+| gg v G | selected all text |         |
+** chinese
+install fcitx and sogou-pinyin
+export LC_CTYPE="zh_CN.UTF-8" >> ~/.profile
+run emacs by shell
 
 **** evil
 C-z 切换holy 和 evil 模式
