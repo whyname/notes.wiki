@@ -1,3 +1,7 @@
+
+**** evil
+C-z 切换holy 和 evil 模式
+**** org
 输入代码块，可以在 emacs 中先输入 <，再输入 s，再按TAB键来生成代码块模板。有以下快捷模板，
 #+BEGIN_EXAMPLE
 s	#+BEGIN_SRC ... #+END_SRC 
