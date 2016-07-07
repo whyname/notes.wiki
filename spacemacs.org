@@ -38,13 +38,15 @@
 | key    | description       | another |
 |--------+-------------------+---------|
 | gg v G | selected all text |         |
+*** evil
+| key    | description       | another |
+|--------+-------------------+---------|
+| C-z | holy and evil |         |
 ** chinese
 install fcitx and sogou-pinyin
 export LC_CTYPE="zh_CN.UTF-8" >> ~/.profile
 run emacs by shell
 
-**** evil
-C-z 切换holy 和 evil 模式
 **** org
 输入代码块，可以在 emacs 中先输入 <，再输入 s，再按TAB键来生成代码块模板。有以下快捷模板，
 #+BEGIN_EXAMPLE
