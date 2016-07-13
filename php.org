@@ -8,3 +8,4 @@ PATH_SEPARATOR 是一个常量，在linux系统中是一个" : "号,Windows上�
 echo DIRECTORY_SEPARATOR=='\\'?'windows 服务器':'不是 widnows 服务器';
 echo PATH_SEPARATOR==';'?'windows 服务器':'不是 widnows 服务器';
 #+END_SRC
+*** laravel
