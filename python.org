@@ -17,3 +17,20 @@ sudo chown -R root.duoyi /var/log/alpaca
 sudo chmod -R 775 /var/log/alpaca 
 python manage.py runserver
 #+END_SRC
+*** unicodeEncodeError
+os.popen('python test.py')
+Python 代码是用管道 / 子进程方式运行，sys.stdout.encoding == None
+#+BEGIN_SRC python
+# -*- coding: utf-8 -*- 
+import os  
+import sys  
+import codecs  
+  
+# 无论如何，请用 linux 系统的当前字符集输出：  
+if sys.stdout.encoding is None:  
+    enc = os.environ['LANG'].split('.')[1]  
+    sys.stdout = codecs.getwriter(enc)(sys.stdout)  # 替换 sys.stdout 
+
+print u'中文'
+#+END_SRC
+http://in355hz.iteye.com/blog/1860787
