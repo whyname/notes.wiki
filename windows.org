@@ -1,0 +1,13 @@
+**** win7系统80端口被占用
+netstat -ano | findstr 80
+
+如果是PID=4的system进程占用
+
+运行->regedit
+  HKEY_LOCAL_MACHINE 
+  ->SYSTEM
+    ->CurrentControlSet
+      ->Services
+        ->HTTP =>start=0
+
+重启电脑
