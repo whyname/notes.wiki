@@ -17,6 +17,37 @@ sudo chown -R root.duoyi /var/log/alpaca
 sudo chmod -R 775 /var/log/alpaca 
 python manage.py runserver
 #+END_SRC
+*** uwsgi 
+#+BEGIN_SRC shell
+pip install uwsgi
+#+END_SRC
+vim uwsgi.ini
+#+BEGIN_EXAMPLE
+[uwsgi]
+chdir=/root/uwsgi/wifi
+module=wifi.wsgi:application
+http=0.0.0.0:8081
+master=True
+pidfile=/tmp/wifi-master.pid
+max-requests=5000
+daemonize=/var/log/uwsgi/wifi.log
+#+END_EXAMPLE
+vim settings.py
+#+BEGIN_SRC python
+DEBUG = False
+STATIC_ROOT = os.path.join(BASE_DIR, "static")
+#+END_SRC
+vim urls.py
+#+BEGIN_SRC python
+from django.conf import settings
+if settings.DEBUG is False:
+    urlpatterns += [
+        url(r'^static/(?P<path>.*)$', 'django.views.static.serve', {
+            'document_root': settings.STATIC_ROOT,
+        }),
+   ]
+#+END_SRC
+uwsgi --ini uwsgi.ini
 *** unicodeEncodeError
 os.popen('python test.py')
 Python 代码是用管道 / 子进程方式运行，sys.stdout.encoding == None
